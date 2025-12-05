@@ -1,0 +1,100 @@
+﻿@model IEnumerable<ST10378422_PROG6212_POE.Models.ClaimApproval>
+
+@{
+    ViewData["Title"] = "Track Claim Status";
+}
+
+<div class="container mt-5">
+    <!-- Display the page title dynamically using ViewData -->
+    <h1 class="text-center">@ViewData["Title"]</h1>
+
+    <!-- Card component for displaying claim approvals -->
+    <div class="card">
+        <!-- Card header with a green background to signify successful approvals -->
+        <div class="card-header bg-success text-white">
+            Claim Approvals
+        </div>
+
+        <!-- Card body containing a table to list claim approvals -->
+        <div class="card-body">
+            <table class="table table-bordered table-hover">
+                <!-- Table header defining column names -->
+                <thead class="thead-light">
+                    <tr>
+                        <th>Reviewed By</th>
+                        <th>Approval Status</th>
+                        <th>Pending/Approval/Rejection Date</th>
+                        <th>Claim Details</th>
+                    </tr>
+                </thead>
+
+                <!-- Table body to dynamically generate rows for each claim approval in the model -->
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <!-- Display the name of the person who reviewed the claim -->
+                            <td>@Html.DisplayFor(modelItem => item.ApprovedBy)</td>
+
+                            <!-- Display the approval status using colored badges (Approved, Pending, Rejected) -->
+                            <td>
+                                @if (item.ApprovalStatus == "Approved")
+                                {
+                                    <span class="badge bg-success">Approved</span>
+                                }
+                                else if (item.ApprovalStatus == "Pending" || string.IsNullOrEmpty(item.ApprovalStatus))
+                                {
+                                    <span class="badge bg-warning">Pending</span>
+                                }
+                                else if (item.ApprovalStatus == "Rejected")
+                                {
+                                    <span class="badge bg-danger">Rejected</span>
+                                }
+                            </td>
+
+                            <!-- Display the approval date or the current date if the status is pending -->
+                            <td>
+                                @if (item.ApprovalStatus == "Pending" || string.IsNullOrEmpty(item.ApprovalStatus))
+                                {
+                                    <!-- If the approval is pending, show the current date -->
+                                    @DateTime.Now.ToString("yyyy-MM-dd")
+                                }
+                                else
+                                {
+                                    <!-- If the approval is completed (Approved/Rejected), show the actual approval date -->
+                                    @Html.DisplayFor(modelItem => item.ApprovalDate)
+                                }
+                            </td>
+
+                            <!-- Display detailed information about the claim (Lecturer, Hours Worked, Total Amount) -->
+                            <td>
+                                @if (item.Claim != null)
+                                {
+                                    <!-- Display Lecturer's full name -->
+                                    <strong>Lecturer:</strong> @item.Claim.Lecturer.FirstName @item.Claim.Lecturer.LastName
+                                    <br />
+
+                                    <!-- Display hours worked on the claim -->
+                                    <strong>Hours Worked:</strong> @item.Claim.HoursWorked
+                                    <br />
+
+                                    <!-- Display the total amount claimed -->
+                                    <strong>Total Amount:</strong> @item.Claim.TotalAmount
+                                    <br />
+                                }
+                                else
+                                {
+                                    <!-- Fallback message if claim data is missing -->
+                                    <em>No Claim Data</em>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+

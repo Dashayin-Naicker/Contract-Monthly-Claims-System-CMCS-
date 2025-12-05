@@ -1,0 +1,147 @@
+﻿@model IEnumerable<ST10378422_PROG6212_POE.Models.LecturerClaim>
+
+@{
+    ViewData["Title"] = "Claims Overview";
+}
+
+<style>
+    /* General Styles */
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: 3rem auto;
+        background-color: #fff;
+        padding: 2rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+    }
+
+    td a {
+        text-decoration: none;
+        color: #007bff;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        border-radius: 5px;
+        margin-right: 10px;
+        color: #fff;
+        text-align: center;
+        display: inline-block;
+        border: none;
+        cursor: pointer;
+    }
+
+    .btn-approve {
+        background-color: #4CAF50;
+        border-color: #4CAF50;
+    }
+
+    .btn-reject {
+        background-color: #f44336;
+        border-color: #f44336;
+    }
+
+    .actions {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .no-doc {
+        color: #999;
+    }
+</style>
+<div class="container">
+    <!-- Page title for Pending Claims Overview -->
+    <h1 class="mt-5">Pending Claims Overview</h1>
+
+    <!-- Table to display the list of pending claims -->
+    <table class="table">
+        <thead>
+            <!-- Table header defining the columns for the data -->
+            <tr>
+                <th>Lecturer</th> <!-- Lecturer's name -->
+                <th>Hours Worked</th> <!-- Number of hours worked by the lecturer -->
+                <th>Hourly Rate</th> <!-- Lecturer's hourly rate -->
+                <th>Total Amount</th> <!-- Calculated total amount (Hours Worked * Hourly Rate) -->
+                <th>Claim Date</th> <!-- Date the claim was submitted -->
+                <th>Additional Notes</th> <!-- Optional additional notes for the claim -->
+                <th>Document</th> <!-- Uploaded document (if available) -->
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Loop through each claim in the model (list of pending claims) -->
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <!-- Display the lecturer's full name (FirstName and LastName) -->
+                    <td>@item.Lecturer.FirstName @item.Lecturer.LastName</td>
+
+                    <!-- Display the number of hours worked -->
+                    <td>@item.HoursWorked</td>
+
+                    <!-- Display the hourly rate -->
+                    <td>@item.HourlyRate</td>
+
+                    <!-- Display the total amount, which is calculated in the back-end -->
+                    <td>@item.TotalAmount</td>
+
+                    <!-- Display the claim date in a short date format (optional value handling) -->
+                    <td>@item.ClaimDate?.ToShortDateString()</td>
+
+                    <!-- Display additional notes or a default message if there are none -->
+                    <td>
+                        @if (item.AdditionalNotes == null)
+                        {
+                            <span class="">No Additional Notes</span> <!-- Default message if no notes -->
+                        }
+                        else
+                        {
+                            @item.AdditionalNotes <!-- Show the additional notes if available -->
+                        }
+                    </td>
+
+                    <!-- Check if a document is uploaded and provide a link to view it -->
+                    <td>
+                        @if (item.Document != null)
+                        {
+                            <!-- Provide a link to view the uploaded document -->
+                            <a href="@Url.Action("ViewDocument", "LecturerClaims", new { id = item.DocumentId })">View Document</a>
+                        }
+                        else
+                        {
+                            <span class="no-doc">No document uploaded</span> <!-- Default message if no document -->
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    
+</div>
+<div>
+    <a class="nav-link text-blue" asp-area="" asp-controller="AllLecturerClaims" asp-action="AllLecturerClaim">View all Claims</a>
+</div>
+
+

@@ -1,0 +1,249 @@
+﻿@model ST10378422_PROG6212_POE.Models.LecturerClaim
+
+@{
+    ViewData["Title"] = "Create Claim";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Claim - CMCS</title>
+    <link rel="stylesheet" href="~/css/submit-claim.css" />
+</head>
+
+<style>
+    /* General Styles */
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background-color: white;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+        text-align: center;
+        color: #4CAF50;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Form Styles */
+    form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    label {
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+        display: block;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="number"],
+    textarea,
+    input[type="file"] {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1rem;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    .btn-submit {
+        background-color: #4CAF50;
+        color: white;
+        padding: 1rem;
+        border: none;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+    }
+
+        .btn-submit:hover {
+            background-color: #45a049;
+        }
+
+    input:focus, textarea:focus {
+        outline: none;
+        border-color: #4CAF50;
+    }
+
+    .upload-container {
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .upload-header {
+        margin-bottom: 30px;
+    }
+
+        .upload-header h1 {
+            font-size: 24px;
+            color: #333;
+        }
+
+        .upload-header p {
+            font-size: 16px;
+            color: #666;
+        }
+
+    .upload-form {
+        margin-top: 20px;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-control,
+    .form-control-file {
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+
+        .form-control:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+        }
+
+    .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+        font-size: 16px;
+        padding: 10px 20px;
+        border-radius: 4px;
+    }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+        }
+
+</style>
+<body>
+    <div class="container">
+        <header>
+            <!-- Page header -->
+            <h1>Submit Claim</h1>
+        </header>
+
+        <main>
+            <!-- Claim submission form, posting to LecturerClaims controller, LecturerClaim action -->
+            <form asp-controller="LecturerClaims" asp-action="LecturerClaim" method="post" enctype="multipart/form-data" class="claim-form">
+
+                <!-- Lecturer selection dropdown (populated from ViewBag) -->
+                <div class="form-group">
+                    <label asp-for="LecturerId" class="control-label">Lecturer Name:</label>
+                    <select asp-for="LecturerId" class="form-control" asp-items="ViewBag.LecturerId"></select>
+                </div>
+
+                <!-- Hours worked input (number) -->
+                <div class="form-group">
+                    <label asp-for="HoursWorked" class="control-label">Hours Worked:</label>
+                    <input asp-for="HoursWorked" class="form-control" type="number" min="0" step="0.01" required oninput="calculateTotalAmount()" />
+                </div>
+
+                <!-- Hourly rate input (number) -->
+                <div class="form-group">
+                    <label asp-for="HourlyRate" class="control-label">Hourly Rate:</label>
+                    <input asp-for="HourlyRate" class="form-control" type="number" min="0" step="0.01" required oninput="calculateTotalAmount()" />
+                </div>
+
+                <!-- Total amount (calculated automatically based on hours worked and hourly rate) -->
+                <div class="form-group">
+                    <label asp-for="TotalAmount" class="control-label">Total Amount:</label>
+                    <input asp-for="TotalAmount" class="form-control" readonly />
+                </div>
+
+                <!-- Optional additional notes for the claim -->
+                <div class="form-group">
+                    <label asp-for="AdditionalNotes" class="control-label">Additional Notes:</label>
+                    <textarea asp-for="AdditionalNotes" class="form-control" rows="4"></textarea>
+                </div>
+
+                <!-- Claim date input (date picker) -->
+                <div class="form-group">
+                    <label asp-for="ClaimDate" class="control-label">Claim Date:</label>
+                    <input asp-for="ClaimDate" class="form-control" type="date" required />
+                </div>
+
+                <!-- File upload for supporting document (required) -->
+                <div class="form-group">
+                    <label for="uploadedDocument">Upload Supporting Document:</label>
+                    <input type="file" name="uploadedDocument" class="form-control" accept=".pdf,.xlsx,.docx" required />
+                    <!-- File format restriction info -->
+                    <small class="form-text text-muted">Accepted formats: .pdf, .xlsx, .docx</small>
+                </div>
+
+                <!-- Submit button -->
+                <button type="submit" class="btn-submit">Submit Claim</button>
+            </form>
+        </main>
+    </div>
+
+    <!-- JavaScript to automatically calculate the total amount based on hours worked and hourly rate -->
+    <script>
+        function calculateTotalAmount() {
+            // Get values from the hours worked and hourly rate fields
+            var hoursWorked = parseFloat(document.getElementById('HoursWorked').value) || 0;
+            var hourlyRate = parseFloat(document.getElementById('HourlyRate').value) || 0;
+
+            // Calculate the total amount
+            var totalAmount = hoursWorked * hourlyRate;
+
+            // Display the calculated amount in the TotalAmount field
+            document.getElementById('TotalAmount').value = totalAmount.toFixed(2);
+        }
+    </script>
+
+    <!-- JavaScript to validate the file upload format before submitting the form -->
+    <script>
+        document.querySelector('form').addEventListener('submit', function (event) {
+            // Get the file input and the selected file
+            var fileInput = document.querySelector('input[name="uploadedDocument"]');
+            var file = fileInput.files[0];
+
+            if (file) {
+                // Get the file extension and validate it against allowed formats
+                var fileType = file.name.split('.').pop().toLowerCase();
+                var allowedExtensions = ['pdf', 'xlsx', 'docx'];
+
+                // If the file format is not allowed, prevent form submission and show an alert
+                if (!allowedExtensions.includes(fileType)) {
+                    alert('Invalid file format. Please upload a PDF, XLSX, or DOCX file.');
+                    event.preventDefault(); // Prevent form submission
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+
+<!-- Include validation scripts partial to enable client-side validation -->
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

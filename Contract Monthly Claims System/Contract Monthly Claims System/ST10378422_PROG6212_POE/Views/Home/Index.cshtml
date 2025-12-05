@@ -1,0 +1,132 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+    /* General Styles */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f0f2f5;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    /* Intro Section */
+    .intro-section {
+        background-image: url('~/images/home-bg.jpg'); /* Add a subtle background image */
+        background-size: cover;
+        background-position: center;
+        background-blend-mode: overlay;
+        padding: 80px 20px;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        margin: 30px 0;
+        background-color: rgba(255, 255, 255, 0.9); /* Light overlay for text clarity */
+    }
+
+    .intro-section h2 {
+        color: #1b6ec2;
+        font-size: 2.5em;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .intro-section p {
+        color: #444;
+        font-size: 1.2em;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    .intro-section .cta-button {
+        display: inline-block;
+        background-color: #1b6ec2;
+        color: white;
+        padding: 15px 30px;
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 1.2em;
+        transition: background-color 0.3s ease;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .intro-section .cta-button:hover {
+        background-color: #145a9c;
+    }
+
+    /* Additional Section for Features */
+    .features-section {
+        background-color: #ffffff;
+        padding: 50px 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        text-align: center;
+        margin: 40px 0;
+    }
+
+    .features-section h3 {
+        color: #1b6ec2;
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    .features-section .feature {
+        display: inline-block;
+        width: 30%;
+        margin: 10px;
+        vertical-align: top;
+    }
+
+    .features-section .feature img {
+        max-width: 60px;
+        margin-bottom: 20px;
+    }
+
+    .features-section .feature p {
+        color: #666;
+        font-size: 1.1em;
+    }
+    }
+</style>
+
+<section class="intro-section">
+    <div class="container">
+        <h2>Welcome to the Contract Monthly Claim System</h2>
+        <p>
+            This system helps lecturers submit their monthly claims, upload supporting documents, track their claims, and allows Programme Coordinators and Academic Managers to verify and approve claims easily.
+        </p>
+        <p>
+            Use the navigation above to access different functionalities, such as logging in, submitting claims, uploading documents, tracking your claims, or approving claims.
+        </p>
+        <!-- Call-to-Action Button -->
+        <a href="/LecturerClaims/LecturerClaim" class="cta-button">Get Started</a>
+    </div>
+</section>
+
+<section class="features-section">
+    <div class="container">
+        <h3>Key Features</h3>
+        <div class="feature">
+            <i class="fas fa-file-alt fa-3x"></i>
+            <p>Submit monthly claims with ease.</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-upload fa-3x"></i>
+            <p>Upload supporting documents for verification.</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-search fa-3x"></i>
+            <p>Track the progress of your submitted claims.</p>
+        </div>
+    </div>
+</section>
+
+

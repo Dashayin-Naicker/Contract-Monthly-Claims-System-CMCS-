@@ -1,0 +1,566 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|c:\\users\\user\\onedrive - advtech ltd\\programming 2b\\st10378422_prog6212_poe\\st10378422_prog6212_poe\\st10378422_prog6212_poe\\controllers\\claimsoverviews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\claimsoverviews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\controllers\\claimapprovalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\claimapprovalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\services\\claimprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\services\\claimprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\services\\claimapprovalvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\services\\claimapprovalvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\interface\\iclaimapprovalvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\interface\\iclaimapprovalvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\claimsoverviews\\claimsoverview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\claimsoverviews\\claimsoverview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\trackclaims\\trackclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\trackclaims\\trackclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\alllecturerclaims\\alllecturerclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\alllecturerclaims\\alllecturerclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\models\\claimapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\models\\claimapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\models\\lecturerclaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\models\\lecturerclaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\controllers\\alllecturerclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\alllecturerclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\home\\track.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\home\\track.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\controllers\\lecturerclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\lecturerclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\controllers\\lecturerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\lecturerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\models\\lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\models\\lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\controllers\\trackclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\trackclaimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\lecturerclaims\\lecturerclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\lecturerclaims\\lecturerclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E10C65-C10A-441B-998D-F004B79F4C81}|UnitTest\\UnitTest.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\unittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E10C65-C10A-441B-998D-F004B79F4C81}|UnitTest\\UnitTest.csproj|solutionrelative:unittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\uhkucsl0..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\migrations\\20241013103010_databasemigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\migrations\\20241013103010_databasemigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\migrations\\contractclaimscontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\migrations\\contractclaimscontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\data\\contractclaimscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\data\\contractclaimscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\controllers\\staffscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\staffscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\views\\lecturers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\views\\lecturers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\st10378422_prog6212_poe\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851F2A2-0D94-4182-9D35-47A2CBAAD462}|ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE.csproj|solutionrelative:st10378422_prog6212_poe\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IClaimApprovalValidator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Interface\\IClaimApprovalValidator.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Interface\\IClaimApprovalValidator.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Interface\\IClaimApprovalValidator.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Interface\\IClaimApprovalValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T14:58:39.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClaimApprovalValidator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Services\\ClaimApprovalValidator.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Services\\ClaimApprovalValidator.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Services\\ClaimApprovalValidator.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Services\\ClaimApprovalValidator.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAAAFUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T14:54:36.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClaimProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Services\\ClaimProcessingService.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Services\\ClaimProcessingService.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Services\\ClaimProcessingService.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Services\\ClaimProcessingService.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAAAFsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T14:58:08.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClaimsOverviews.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\ClaimsOverviews.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\ClaimsOverviews.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\ClaimsOverviews.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\ClaimsOverviews.cs",
+              "ViewState": "AQIAAHwAAAAAAAAAAAAAABIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T11:21:32.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClaimApprovalsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\ClaimApprovalsController.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\ClaimApprovalsController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\ClaimApprovalsController.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\ClaimApprovalsController.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAAAAGUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T10:56:53.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrackClaim.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\TrackClaims\\TrackClaim.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\TrackClaims\\TrackClaim.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\TrackClaims\\TrackClaim.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\TrackClaims\\TrackClaim.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-14T18:36:49.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AllLecturerClaim.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\AllLecturerClaims\\AllLecturerClaim.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\AllLecturerClaims\\AllLecturerClaim.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\AllLecturerClaims\\AllLecturerClaim.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\AllLecturerClaims\\AllLecturerClaim.cshtml",
+              "ViewState": "AQIAAG8AAAAAAAAAAAAAAAAAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-19T17:33:46.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClaimsOverview.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\ClaimsOverviews\\ClaimsOverview.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\ClaimsOverviews\\ClaimsOverview.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\ClaimsOverviews\\ClaimsOverview.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\ClaimsOverviews\\ClaimsOverview.cshtml",
+              "ViewState": "AQIAAH0AAAAAAAAAAAAAAI0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-19T14:45:51.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACsAAAB9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-08T11:30:17.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClaimApproval.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\ClaimApproval.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Models\\ClaimApproval.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\ClaimApproval.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Models\\ClaimApproval.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T09:58:50.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LecturerClaim.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\LecturerClaim.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Models\\LecturerClaim.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\LecturerClaim.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Models\\LecturerClaim.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAACoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T09:57:57.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AllLecturerClaimsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\AllLecturerClaimsController.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\AllLecturerClaimsController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\AllLecturerClaimsController.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\AllLecturerClaimsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T17:24:43.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Track.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Home\\Track.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\Home\\Track.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Home\\Track.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\Home\\Track.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-08T18:48:48.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAAAGcAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-19T17:14:48.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\Staff.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Models\\Staff.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\Staff.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Models\\Staff.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T10:00:51.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Lecturer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\Lecturer.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Models\\Lecturer.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\Lecturer.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Models\\Lecturer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T09:49:57.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LecturerClaimsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\LecturerClaimsController.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\LecturerClaimsController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\LecturerClaimsController.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\LecturerClaimsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T10:47:59.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LecturersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\LecturersController.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\LecturersController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\LecturersController.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\LecturersController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T11:25:19.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Program.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Program.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Program.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAABUAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T10:19:13.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\appsettings.json",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\appsettings.json",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-13T10:16:01.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LecturerClaim.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\LecturerClaims\\LecturerClaim.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\LecturerClaims\\LecturerClaim.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\LecturerClaims\\LecturerClaim.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\LecturerClaims\\LecturerClaim.cshtml",
+              "ViewState": "AQIAANAAAAAAAAAAAAAAAPkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-13T10:53:29.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TrackClaimsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\TrackClaimsController.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\TrackClaimsController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\TrackClaimsController.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\TrackClaimsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T18:40:31.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\UnitTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\UnitTest\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTest\\UnitTest1.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-17T18:04:21.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Models\\Document.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\Document.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Models\\Document.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAcAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T09:59:26.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\uhkucsl0..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\uhkucsl0..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-10-15T17:52:09.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20241013103010_DatabaseMigration.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Migrations\\20241013103010_DatabaseMigration.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Migrations\\20241013103010_DatabaseMigration.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Migrations\\20241013103010_DatabaseMigration.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Migrations\\20241013103010_DatabaseMigration.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAAAGIAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T17:39:11.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ContractClaimsContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Migrations\\ContractClaimsContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Migrations\\ContractClaimsContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Migrations\\ContractClaimsContextModelSnapshot.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Migrations\\ContractClaimsContextModelSnapshot.cs",
+              "ViewState": "AQIAAL0AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T17:38:43.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ContractClaimsContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Data\\ContractClaimsContext.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Data\\ContractClaimsContext.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Data\\ContractClaimsContext.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Data\\ContractClaimsContext.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T10:09:47.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-09-08T10:28:04.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StaffsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\StaffsController.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\StaffsController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\StaffsController.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\StaffsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T16:58:16.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Lecturers\\Create.cshtml",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Views\\Lecturers\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Views\\Lecturers\\Create.cshtml",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Views\\Lecturers\\Create.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-13T11:42:14.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T11:42:26.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ST10378422_PROG6212_POE\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive - ADvTECH Ltd\\Programming 2B\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\ST10378422_PROG6212_POE\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ST10378422_PROG6212_POE\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T11:03:05.59Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

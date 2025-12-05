@@ -1,0 +1,119 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ST10378422_PROG6212_POE
+build_property.RootNamespace = ST10378422_PROG6212_POE
+build_property.ProjectDir = C:\Users\User\OneDrive - ADvTECH Ltd\Programming 2B\ST10378422_PROG6212_POE\ST10378422_PROG6212_POE\ST10378422_PROG6212_POE\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\User\OneDrive - ADvTECH Ltd\Programming 2B\ST10378422_PROG6212_POE\ST10378422_PROG6212_POE\ST10378422_PROG6212_POE
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/AllLecturerClaims/AllLecturerClaim.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWxsTGVjdHVyZXJDbGFpbXNcQWxsTGVjdHVyZXJDbGFpbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/ClaimApprovals/ClaimApproval.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhaW1BcHByb3ZhbHNcQ2xhaW1BcHByb3ZhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/ClaimsOverviews/ClaimsOverview.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhaW1zT3ZlcnZpZXdzXENsYWltc092ZXJ2aWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Home/Track.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUcmFjay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/LecturerClaims/LecturerClaim.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJDbGFpbXNcTGVjdHVyZXJDbGFpbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Lecturers/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Lecturers/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Lecturers/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Lecturers/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Lecturers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Staffs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhZmZzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Staffs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhZmZzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Staffs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhZmZzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Staffs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhZmZzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Staffs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhZmZzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/TrackClaims/TrackClaim.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhY2tDbGFpbXNcVHJhY2tDbGFpbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/OneDrive - ADvTECH Ltd/Programming 2B/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/ST10378422_PROG6212_POE/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-ajtmh59zr4
